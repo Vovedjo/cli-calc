@@ -1,0 +1,26 @@
+# Виртуальное окружение
+.venv/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+
+# Кэш инструментов
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Покрытие тестами
+.coverage
+htmlcov/
+
+# Сборка проекта
+build/
+dist/
+*.egg-info/
+
+# Переменные окружения
+.env
+
+# Настройки IDE
+.idea/
